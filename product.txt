@@ -1,0 +1,3 @@
+Vitamin C Serum,Plum,102,2000,France
+Skin Cleanser,Cetaphil,67,2500,Switzerland
+Sunscreen,Aqualogica,53,1000,Nepal
